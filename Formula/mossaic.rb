@@ -11,23 +11,23 @@ class Mossaic < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/vyncint/mossaic/releases/download/v0.9.0/mossaic-0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2249fed1b98eb577c3110879ed8446b3d5603da85251af6db5789ea7d26bdc1f"
+      url "https://github.com/vyncint/mossaic/releases/download/v0.9.1/mossaic-0.9.1-aarch64-apple-darwin.tar.gz"
+      sha256 "79137e204644bb9f2eacd7095311e40797e876651d964db1e718b600246599b5"
     end
     on_intel do
-      url "https://github.com/vyncint/mossaic/releases/download/v0.9.0/mossaic-0.9.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ea2e7af590c20ea7c410e4c8166579d69e2c1b69ae09bb697dfc7faf1fe7615d"
+      url "https://github.com/vyncint/mossaic/releases/download/v0.9.1/mossaic-0.9.1-x86_64-apple-darwin.tar.gz"
+      sha256 "9d7ca4a1aec71fbf3c19e12931861c338f578d0f50a007f1d8278ea48f16c048"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vyncint/mossaic/releases/download/v0.9.0/mossaic-0.9.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7cb76eee1976e0cfd9ccff9237479f16b551330ac4f63355eecab2e722273dbb"
+      url "https://github.com/vyncint/mossaic/releases/download/v0.9.1/mossaic-0.9.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "44b72dd2ef230a5dbc7f7d88b2ec74a31bcbf705fd58dc0f0120ef294bd326a3"
     end
     on_intel do
-      url "https://github.com/vyncint/mossaic/releases/download/v0.9.0/mossaic-0.9.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "49d529a5a6ef2d849b265f74abdb982c5d73d111549f99cef18cf341d97ff19c"
+      url "https://github.com/vyncint/mossaic/releases/download/v0.9.1/mossaic-0.9.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c29d9cf8cc8526be35369d921ed2517ecf2b45e57aef86e7eefd2df20ff095e5"
     end
   end
 
